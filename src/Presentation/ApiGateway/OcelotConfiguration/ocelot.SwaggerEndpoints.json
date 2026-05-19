@@ -1,0 +1,30 @@
+{
+  "SwaggerEndPoints": [
+    {
+      "Key": "identity",
+      "Config": [
+        {
+          "Name": "Identity Web API",
+          "Version": "v1",
+          "Service": {
+            "Name": "identity",
+            "Path": "/swagger/v1/swagger.json"
+          }
+        }
+      ]
+    },
+    {
+      "Key": "mailSender",
+      "Config": [
+        {
+          "Name": "Mail Sender Web API",
+          "Version": "v1",
+          "Service": {
+            "Name": "mailSender",
+            "Path": "/swagger/v1/swagger.json"
+          }
+        }
+      ]
+    }
+  ]
+}

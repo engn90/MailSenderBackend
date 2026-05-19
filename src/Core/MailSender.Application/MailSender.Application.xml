@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MailSender.Application</name>
+    </assembly>
+    <members>
+        <member name="M:MailSender.Application.Helper.LevenshteinDistance.Compute(System.String,System.String)">
+            <summary>
+            Compute the distance between two strings.
+            </summary>
+        </member>
+    </members>
+</doc>

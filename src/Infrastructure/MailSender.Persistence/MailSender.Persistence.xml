@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>MailSender.Persistence</name>
+    </assembly>
+    <members>
+        <member name="T:MailSender.Persistence.EntityFrameworkCore.Migrations.IdentityMigration.Initial">
+            <inheritdoc />
+        </member>
+        <member name="M:MailSender.Persistence.EntityFrameworkCore.Migrations.IdentityMigration.Initial.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MailSender.Persistence.EntityFrameworkCore.Migrations.IdentityMigration.Initial.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MailSender.Persistence.EntityFrameworkCore.Migrations.IdentityMigration.Initial.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:MailSender.Persistence.EntityFrameworkCore.Migrations.MailSenderMigration.Initial">
+            <inheritdoc />
+        </member>
+        <member name="M:MailSender.Persistence.EntityFrameworkCore.Migrations.MailSenderMigration.Initial.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MailSender.Persistence.EntityFrameworkCore.Migrations.MailSenderMigration.Initial.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:MailSender.Persistence.EntityFrameworkCore.Migrations.MailSenderMigration.Initial.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>

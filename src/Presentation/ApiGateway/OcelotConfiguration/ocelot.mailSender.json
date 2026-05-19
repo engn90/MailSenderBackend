@@ -1,0 +1,25 @@
+{
+  "Routes": [
+    {
+      "DownstreamPathTemplate": "/api/{everything}",
+      "ServiceName": "mailSender",
+      "UpstreamPathTemplate": "/{everything}",
+      "UpstreamHttpMethod": [ "Get", "Post", "Put" ],
+      "SwaggerKey": "mailSender",
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "IdentityApiKey",
+        "AllowedScopes": [ "mailsender.scope" ]
+      },
+      "AddHeadersToRequest": {
+        "UserId": "Claims[sub] > value[0]",
+        "FirstName": "Claims[firstName] > value[0]",
+        "LastName": "Claims[lastName] > value[0]",
+        "TenantApplicationId": "Claims[tenantApplicationId] > value[0]",
+        "UserApplicationId": "Claims[userApplicationId] > value[0]",
+        "TenantId": "Claims[tenantId] > value[0] > |",
+        "TenantName": "Claims[tenantName] > value[0] > |",
+        "RoleIds": "Claims[roleIds] > value > |"
+      }
+    }
+  ]
+}

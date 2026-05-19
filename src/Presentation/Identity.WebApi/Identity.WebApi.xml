@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>Identity.WebApi</name>
+    </assembly>
+    <members>
+        <member name="T:Identity.WebApi.Data.Migrations.IdentityServer.ConfigurationDb.InitialIdentityServerConfigurationDbMigration">
+            <inheritdoc />
+        </member>
+        <member name="M:Identity.WebApi.Data.Migrations.IdentityServer.ConfigurationDb.InitialIdentityServerConfigurationDbMigration.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Identity.WebApi.Data.Migrations.IdentityServer.ConfigurationDb.InitialIdentityServerConfigurationDbMigration.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Identity.WebApi.Data.Migrations.IdentityServer.ConfigurationDb.InitialIdentityServerConfigurationDbMigration.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="T:Identity.WebApi.Data.Migrations.IdentityServer.PersistedGrantDb.InitialIdentityServerPersistedGrantDbMigration">
+            <inheritdoc />
+        </member>
+        <member name="M:Identity.WebApi.Data.Migrations.IdentityServer.PersistedGrantDb.InitialIdentityServerPersistedGrantDbMigration.Up(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Identity.WebApi.Data.Migrations.IdentityServer.PersistedGrantDb.InitialIdentityServerPersistedGrantDbMigration.Down(Microsoft.EntityFrameworkCore.Migrations.MigrationBuilder)">
+            <inheritdoc />
+        </member>
+        <member name="M:Identity.WebApi.Data.Migrations.IdentityServer.PersistedGrantDb.InitialIdentityServerPersistedGrantDbMigration.BuildTargetModel(Microsoft.EntityFrameworkCore.ModelBuilder)">
+            <inheritdoc />
+        </member>
+    </members>
+</doc>
